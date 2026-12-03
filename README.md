@@ -35,7 +35,6 @@ Drag anywhere to move it; resize from the edges. Turn the phone sideways and the
 
 - The phone's sound plays on the Mac, not the phone, while mirroring.
 - View only: you can't tap the phone from the Mac. Apple's built-in iPhone Mirroring app does that.
-- Portrait only.
 - Frame rate is logged to `~/Library/Logs/iPhoneMirror.log`.
 
 ## Bezel images
